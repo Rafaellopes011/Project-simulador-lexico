@@ -1,0 +1,6 @@
+int a = 1;
+int b = a +;
+print(a);
+int c = 2;
+print(a b);
+int d = 3;

@@ -1,0 +1,7 @@
+int a = 5 @ + 2;
+sku s = CAM-042;
+sku t = CAM-0042-X;
+bool Ok = true;
+print(a);
+print(s);
+print(t);

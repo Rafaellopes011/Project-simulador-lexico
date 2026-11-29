@@ -1,0 +1,7 @@
+int a = true;
+bool b = 1 + 2;
+sku s = 10;
+int c = a + b;
+b = a;
+print(c);
+print(s);

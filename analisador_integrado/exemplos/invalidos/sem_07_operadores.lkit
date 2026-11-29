@@ -1,0 +1,9 @@
+int a = 1;
+bool b = a == true;
+bool c = !a;
+int d = -b;
+bool e = a && b;
+print(b + 1);
+print(c);
+print(d);
+print(e);

@@ -1,0 +1,8 @@
+int a = 1;
+{
+    int interna = 2;
+    print(interna);
+}
+print(interna);
+int v;
+print(v);

@@ -1,0 +1,9 @@
+int a = 5;
+if (a) {
+    print(a);
+}
+while (a + 1) {
+    a = a - 1;
+}
+bool b = a / 0 > 1;
+print(b);

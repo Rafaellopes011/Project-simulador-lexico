@@ -1,0 +1,7 @@
+int n = 3;
+sku s = CAM-0001;
+kit k = (s + (BON-0001 + BON-0001));
+kit j = (n + s);
+k = CAM-0001;
+print(k);
+print(j);

@@ -1,0 +1,24 @@
+// controle de estoque com kits
+int total = 0;
+int limite = 100;
+bool alerta = false;
+sku principal = TEN-1999-G;
+kit promocao = (principal + (CAM-0042-M + BON-0001));
+
+/* laco de reposicao */
+while (total < limite) {
+    int lote = 25;
+    total = total + lote;
+    if (total >= 50 || alerta) {
+        bool metade = total / 2 > 30;
+        if (metade && !alerta) {
+            alerta = true;
+        }
+    }
+}
+
+if (alerta == true) {
+    print(promocao);
+} else {
+    print(-total);
+}

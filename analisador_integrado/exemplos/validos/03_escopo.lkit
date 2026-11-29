@@ -1,0 +1,13 @@
+int x = 1;
+{
+    int x = 2;
+    print(x);
+}
+if (x == 1) {
+    int y = x + 1;
+    print(y);
+} else if (x == 2) {
+    print(x);
+} else {
+    print(0);
+}

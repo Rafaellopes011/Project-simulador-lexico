@@ -1,0 +1,13 @@
+int estoque = 10;
+bool ativo = true;
+sku item = CAM-0042-M;
+
+while (estoque > 0) {
+    estoque = estoque - 1;
+    if (estoque < 5 && ativo) {
+        print(estoque);
+    } else {
+        ativo = !ativo;
+    }
+}
+print(item);

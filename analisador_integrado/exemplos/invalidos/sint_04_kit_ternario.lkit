@@ -1,0 +1,2 @@
+kit k = (CAM-0042+BON-0001+TEN-1999-G);
+print(k);

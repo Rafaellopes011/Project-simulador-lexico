@@ -1,0 +1,9 @@
+sku camisa = CAM-0042;
+kit combo = (camisa + (BON-0001 + TEN-1999-G));
+kit simples = CAM-0042-M;
+kit unico = ((BON-0001));
+int preco = 2 * (10 + 5) - 7 % 2;
+print(combo);
+print(simples);
+print(unico);
+print(preco);
